@@ -1,0 +1,36 @@
+# Code repositories (read-only reference, not to be committed to wiki)
+purchase-order-solution/
+quoting-agent-solution/
+
+# Validation reports
+dci_quality_report.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
