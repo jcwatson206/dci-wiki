@@ -1,12 +1,12 @@
 ---
 title: "DCI AI Automation Project - Wiki Home"
 owner: "Crowe AI Team"
-last_updated: "2025-10-06"
+last_updated: "2025-10-07"
 classification: "Internal - Confidential"
 tags: ["home", "overview"]
-status: "Draft"
+status: "Published"
 reviewer: "TBD"
-completion: 0
+completion: 100
 ---
 
 # DCI AI Automation Project - Wiki Home
@@ -23,32 +23,41 @@ High-level project summary, client overview, goals, objectives, success criteria
 ### 2. [Client Background & Business Context](02_Client_Background/Overview.md)
 Detailed information about the client's business context, market positioning, customer journey, pain points, and strategic objectives.
 
-### 3. [Technical Solution](03_Technical_Solution/00_Architecture_Overview.md)
-Comprehensive technical documentation covering:
+### 3. [Technical Documentation](03_Technical_Documentation/01_Purchase_Order_Validation_Agent/01_Overview.md)
+Detailed technical documentation for each solution:
+- Purchase Order Validation Agent
+- Quoting Agent
+- Developer onboarding
+
+### 4. [Solution Architecture](04_Solution_Architecture/00_Architecture_Overview.md)
+Comprehensive shared technical documentation covering:
 - System architecture and design
-- Purchase Order Solution
-- Quoting Agent Solution
+- Data architecture
 - Integration services and APIs
 - AI/ML model management
+- Deployment and CI/CD
+- Security and compliance
 - Testing and validation strategies
 
-### 4. [Operations & Governance](04_Operations_and_Governance/Overview.md)
+### 5. [Operations & Governance](05_Operations_and_Governance/Overview.md)
 Operational runbooks, security protocols, compliance requirements, quality assurance procedures, and support escalation paths.
 
-### 5. [Future Roadmap](05_Future_Roadmap/Overview.md)
+### 6. [Future Roadmap](06_Future_Roadmap/Overview.md)
 Planned enhancements, scalability strategies, AI model improvements, and long-term success criteria.
 
-### 6. [Knowledge Base & Training](06_Knowledge_Base/Overview.md)
+### 7. [Knowledge Base & Training](07_Knowledge_Base/Overview.md)
 User guides, training materials, FAQs, and glossary of terms.
 
 ---
 
 ## Quick Links
 
-- [Architecture Overview](03_Technical_Solution/00_Architecture_Overview.md)
-- [Developer Onboarding Guide](03_Technical_Solution/09_Developer_Onboarding.md)
-- [Security & Compliance](03_Technical_Solution/07_Security_and_Compliance.md)
-- [Runbook](04_Operations_and_Governance/Runbook.md)
+- [Architecture Overview](04_Solution_Architecture/00_Architecture_Overview.md)
+- [Purchase Order Validation Agent](03_Technical_Documentation/01_Purchase_Order_Validation_Agent/01_Overview.md)
+- [Quoting Agent](03_Technical_Documentation/02_Quoting_Agent/01_Overview.md)
+- [Developer Onboarding Guide](03_Technical_Documentation/09_Developer_Onboarding.md)
+- [Security & Compliance](04_Solution_Architecture/07_Security_and_Compliance.md)
+- [Runbook](05_Operations_and_Governance/Runbook.md)
 
 ---
 
@@ -64,11 +73,11 @@ All pages in this wiki follow the standards defined in [CLAUDE.md](/.attachments
 
 ## Getting Started
 
-**For Developers:** Start with the [Developer Onboarding Guide](03_Technical_Solution/09_Developer_Onboarding.md)
-**For Operations:** Review the [Runbook](04_Operations_and_Governance/Runbook.md) and [Security Guidelines](03_Technical_Solution/07_Security_and_Compliance.md)
+**For Developers:** Start with the [Developer Onboarding Guide](03_Technical_Documentation/09_Developer_Onboarding.md)
+**For Operations:** Review the [Runbook](05_Operations_and_Governance/Runbook.md) and [Security Guidelines](04_Solution_Architecture/07_Security_and_Compliance.md)
 **For Business Stakeholders:** Begin with [Project Overview](01_Project_Overview/Overview.md) and [Client Background](02_Client_Background/Overview.md)
 
 ---
 
-**Last Updated:** 2025-10-06
+**Last Updated:** 2025-10-07
 **Maintained By:** Crowe AI Delivery Team
