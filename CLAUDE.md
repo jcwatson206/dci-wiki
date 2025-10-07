@@ -165,7 +165,18 @@ npm run validate-dci-wiki  # Custom validation for DCI project
 
 ---
 
-## 10. Page Generation Behavior (Claude Code)
+## 10. Page Generation Behavior
+
+### Hard Grounding Requirement (Technical Pages)
+
+For any technical documentation under `/03_Technical_Solution/` and its subfolders:
+
+- Claude Code **must only** generate content that is **directly grounded in actual source artifacts** (code files, configs, pipeline YAMLs) present in the connected repositories.
+- If source repositories are **not connected or unavailable**, Claude Code **must not** generate narrative technical content. It may only produce the approved **TODO scaffold** (YAML + disclaimer + question list).
+- Every generated technical page **must include a `code_reference` block** in the YAML frontmatter that lists the **exact repos, branches/tags, and file paths** Claude relied on for that page.
+- Where feasible, include **symbol-level or line-level anchors** (e.g., class/method names) in the body to make traceability explicit.
+- If the codebase contains **conflicting or insufficient** information, Claude must **stop and request human guidance**, rather than inferring or fabricating details.
+ (Claude Code)
 
 When generating wiki pages from `DCI_Project_Wiki_Starter_Template_for_Claude.md`:
 1. Read hierarchy and metadata definitions from this file  
@@ -206,6 +217,27 @@ Claude Code output and human collaboration are successful when:
 ---
 
 ## 13. Multi-Repository Context & Content Generation Rules
+
+#### Read-Only + Provenance Policy
+
+- Application repositories are **read-only** and used **only for reference**.
+- Every technical page must declare provenance via frontmatter:
+
+```yaml
+provenance:
+  generated_from: "code"            # must be "code" for technical pages
+  generated_on: "2025-10-07"
+  sources:
+    - repo: "REPO_NAME"
+      branch: "BRANCH_OR_TAG"
+      files:
+        - "/path/to/File1.cs"
+        - "/path/to/File2.yml"
+```
+
+- Claude must **not** synthesize details not discoverable from these sources.
+- If the required sources are missing, inaccessible, or ambiguous, Claude must **defer** with the TODO scaffold rather than invent content.
+
 
 Claude Code operates with **multiple repositories loaded into a single session**:  
 - The **DCI Wiki Repository** (primary output target)  
@@ -322,6 +354,12 @@ If the wiki originates in GitHub:
 
 ## 16. Automated Wiki Validation – DCI Quality Gates
 
+#### Grounding Enforcement (Advisory)
+
+- Technical pages should **fail validation** if they lack a `code_reference` block or `provenance.generated_from: "code"` in the YAML frontmatter.
+- Teams may extend `scripts/dci_wiki_validator.py` to hard-enforce these fields as part of the CI quality gates.
+
+
 Claude Code must execute **DCI Wiki validation** after generating or modifying any wiki content. 
 This ensures that all updates meet structural, language, and metadata quality gates before being committed.
 
@@ -394,4 +432,3 @@ When generating or editing pages:
 2. Run the validation script (`--scope auto`).
 3. Review output logs; resolve issues.
 4. Only create a commit/PR once validation passes with a score ≥ 8.0.
-

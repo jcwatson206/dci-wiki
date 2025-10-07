@@ -155,10 +155,11 @@ docker-compose up test --build
 ## References
 
 ### Related Wiki Pages
-- [Architecture](./Architecture.md) - Detailed architectural overview
-- [Data Processing](./Data_Processing.md) - Document processing pipeline details
-- [Validation Logic](./Validation_Logic.md) - Vetting and validation rules
-- [Deployment](./Deployment.md) - Deployment procedures and configuration
+- [Architecture](./02_Architecture.md) - Detailed architectural overview
+- [Codebase Overview](./03_Codebase_Overview.md) - Detailed codebase structure
+- [API Documentation](./04_API_Documentation.md) - REST API reference
+- [Data Processing](./05_Data_Processing.md) - Document processing pipeline details
+- [Process Flow](./06_Process_Flow.md) - Process flow diagrams
 
 ### Source Code References
 - Main application: `/purchase-order-solution/DCIOrderEntryAgent/`
