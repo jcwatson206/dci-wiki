@@ -112,18 +112,39 @@ Before commit, Claude Code must verify:
 
 ---
 
-## 6. Branching & Pull Request Process
+## 6. Git Workflow & Azure DevOps Wiki Integration
+
+### Repository Configuration
+This wiki repository is configured with two remotes:
+- **`azure`** (Primary): Azure DevOps Wiki repository
+  - URL: `https://dev.azure.com/DCICloud/AI%20-%20MVP/_git/AI---MVP.wiki`
+  - Wiki URL: https://dev.azure.com/DCICloud/AI%20-%20MVP/_wiki/wikis/AI---MVP.wiki/97/Home
+- **`origin`** (Backup): GitHub repository
+  - URL: `https://github.com/jcwatson206/dci-wiki`
 
 ### Branching Rules
-- **Main Branch**: `wikiMaster`
-- **Feature Branches**: one per update (e.g., `feature/add-po-architecture`)
-- Always branch from `wikiMaster` and submit PRs back into it
+- **Local Branch**: `main` (work branch in Codespaces/local environment)
+- **Azure DevOps Wiki Branch**: `wikiMaster` (published wiki content)
+- **GitHub Branch**: `main` (backup/version control)
+
+### Push Workflow
+When pushing changes, **ALWAYS** push to both remotes:
+
+```bash
+# 1. Push to Azure DevOps wiki (PRIMARY - this publishes to the live wiki)
+git push azure main:wikiMaster
+
+# 2. Push to GitHub (BACKUP - for version control)
+git push origin main
+```
+
+**IMPORTANT**: Azure DevOps wikis require the `wikiMaster` branch. Pushing to `azure main` will NOT update the visible wiki.
 
 ### Pull Request Requirements
 - PRs must include:
-  - Validation pass confirmation  
-  - Reviewer listed in YAML  
-  - Clear commit message with section reference  
+  - Validation pass confirmation
+  - Reviewer listed in YAML
+  - Clear commit message with section reference
 - All wiki changes require human approval prior to merge
 
 ---
