@@ -4,7 +4,7 @@ owner: "Crowe AI Team"
 last_updated: "2025-10-07"
 classification: "Internal - Confidential"
 tags: ["quoting-agent", "codebase", "architecture", "durable-functions", "semantic-kernel"]
-status: "Published"
+status: "Draft"
 reviewer: "TBD"
 completion: 100
 provenance:

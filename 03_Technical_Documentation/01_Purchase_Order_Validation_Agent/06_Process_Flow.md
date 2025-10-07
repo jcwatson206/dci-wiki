@@ -4,7 +4,7 @@ owner: "Crowe AI Team"
 last_updated: "2025-10-07"
 classification: "Internal - Confidential"
 tags: ["purchase-order", "process-flow", "workflow", "architecture"]
-status: "Published"
+status: "Draft"
 reviewer: "TBD"
 completion: 100
 code_reference:

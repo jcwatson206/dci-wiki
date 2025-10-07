@@ -4,7 +4,7 @@ owner: "Crowe AI Team"
 last_updated: "2025-10-07"
 classification: "Internal - Confidential"
 tags: ["quoting-agent", "azure-functions", "semantic-kernel", "document-processing", "ai-extraction"]
-status: "Published"
+status: "Draft"
 completion: 100
 code_reference:
   repo: "quoting-agent-solution"

@@ -4,7 +4,7 @@ owner: "Crowe AI Team"
 last_updated: "2025-10-07"
 classification: "Internal - Confidential"
 tags: ["architecture", "durable-functions", "semantic-kernel", "entity-framework", "azure-openai"]
-status: "Published"
+status: "Draft"
 completion: 100
 code_reference:
   repo: "quoting-agent-solution"
